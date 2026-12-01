@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rowspot.github.io/sitemap.xml
